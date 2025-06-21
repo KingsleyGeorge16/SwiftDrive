@@ -412,6 +412,190 @@ nav{
 } */
 
 
+/* ======================================== */
+/*          Contact CSS                     */
+/* ======================================== */
+.contact__info{
+    margin-top: 10px;
+    font-size: 18px;
+}
+
+.contact__info i{
+    padding: 10px;
+    font-size: 24px;
+}
+
+.contact__info a{
+    text-decoration: none;
+    text-underline-offset: 7px;
+    color: #0f172a;
+    transition: .3s ease;
+}
+
+.contact__info a:hover{
+    text-decoration: underline;
+    text-underline-offset: 7px;
+    color: #fc8023;
+}
+
+.input__box{
+    border: 1.5px solid #fc8023;
+    padding: 10px;
+    width: 250px;
+    border-radius: 7px;
+    font-size: 18px;
+    margin-bottom: 10px;
+    outline: none;
+}
+
+.input__text{
+    border: 1.5px solid #fc8023;
+    border-radius: 7px;
+    padding: 10px;
+    font-size: 18px;
+    width: 510px;
+    resize: none;
+    outline: none;
+}
+
+.input__box:focus,
+.input__text:focus{
+    color: #fc8023;
+}
+
+.body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.form__container{
+    padding: 40px;
+    border-radius: 20px;
+    border: 8px solid #fc8023;
+    box-shadow: -5px -5px 15px rgba(255, 133, 4, 0.432),
+        5px 5px 15px rgba(253, 98, 9, 0.708), inset -5px -5px 15px rgba(243, 109, 6, 0.862), inset 5px 5px 15px rgba(251, 115, 4, 0.259);
+}
+
+.form__container .signup__form{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 25px;
+    width: 250px;
+}
+
+.form__container .signup__form .input__field{
+    position: relative;
+    width: 300px;
+}
+
+.form__container .signup__form .input__field input{
+    padding: 12px 10px 12px 48px;
+    border: none;
+    width: 100%;
+    background: transparent;
+    border: 1.5px solid #fc8023;
+    color: #000;
+    font-weight: 600;
+    border-radius: 25px;
+    font-size: 1.2em;
+    box-shadow: -5px -5px 15px rgba(255, 133, 4, 0.432), 0px 0px 5px rgba(243, 109, 6, 0.862);
+    transition: .3s ease;
+    outline: none;
+}
+
+.form__container .signup__form .input__field input:focus{
+    color: #fc8023;
+}
+
+.form__container .signup__form .input__field span{
+    position: absolute;
+    left: 0;
+    padding: 12px 10px 12px 48px;
+    pointer-events: none;
+    font-size: 19px;
+    color: #475569;
+    font-weight: 600;
+    transition: .3s ease;
+    letter-spacing: .05em;
+}
+
+.form__container .signup__form .input__field .input-box:valid~span,
+.form__container .signup__form .input__field .input-box:focus~span{
+    color: #000;
+    border: 1.5px solid #fc8023;
+    background: #fc8023;
+    transform: translateX(25px) translateY(-7px);
+    font-size: .7em;
+    padding: 2px 15px;
+    border-radius: 10px;
+    letter-spacing: .1em;
+    display: none;
+}
+
+.form__container .signup__form .input__field .box:valid~span,
+.form__container .signup__form .input__field .box:focus~span{
+    color: #000;
+    border: 1.5px solid #fc8023;
+    background: #fc8023;
+    transform: translateX(25px) translateY(-7px);
+    font-size: .7em;
+    padding: 2px 15px;
+    border-radius: 10px;
+    letter-spacing: .1em;
+}
+
+.form__container .signup__form .input__field input:valid
+.form__container .signup__form .input__field input:focus{
+    border: 1px solid #fc8023;
+}
+
+.form__container .signup__form .input__field i{
+    position: absolute;
+    top: 15px; left: 16px;
+    width: 25px;
+    padding: 2px 0px;
+    padding-right: 8px;
+    color: #fc8023;
+    border-right: 1.5px solid #fc8023;
+}
+
+.submit__form{
+    padding: 10px;
+    margin-top: 7px;
+    font-size: 16px;
+    border: 1.5px solid #fc8023;
+    background: var(--gradient);
+    border-radius: 25px;
+    width: 290px;
+    height: 45px;
+    transition: .3s ease;
+    cursor: pointer;
+    box-shadow: -5px -5px 15px rgba(255, 102, 0, 0.7),
+        5px 5px 15px rgba(255, 112, 3, 0.607), inset -5px -5px 15px rgba(255, 100, 3, 0.687), inset 5px 5px 15px rgb(179, 66, 1);
+}
+
+.submit__form:hover{
+    background: var(--gradient-2);
+    color: #000;
+    box-shadow: none;
+    transform: scale(1.1);
+}
+
+.login{
+    color: #000;
+    text-decoration: none;
+    text-underline-offset: 7px;
+    transition: .3s ease;
+}
+
+.login:hover{
+    color: #fc8023;
+    text-decoration: underline;
+    text-underline-offset: 7px;
+}
 
 
 
@@ -421,7 +605,7 @@ nav{
 
 
 /* ======================================== */
-/*          Contact CSS                     */
+/*          Download CSS                    */
 /* ======================================== */
 .download__container{
     overflow: hidden;
