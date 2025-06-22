@@ -490,8 +490,6 @@ nav{
     padding: 40px;
     border-radius: 20px;
     border: 8px solid #fc8023;
-    /* box-shadow: -5px -5px 15px rgba(255, 133, 4, 0.432),
-        5px 5px 15px rgba(253, 98, 9, 0.708), inset -5px -5px 15px rgba(243, 109, 6, 0.862), inset 5px 5px 15px rgba(251, 115, 4, 0.259); */
 }
 
 .form__container .signup__form{
@@ -518,7 +516,6 @@ nav{
     font-weight: 600;
     border-radius: 25px;
     font-size: 1.2em;
-    /* box-shadow: -5px -5px 15px rgba(255, 133, 4, 0.432), 0px 0px 5px rgba(243, 109, 6, 0.862); */
     transition: .3s ease;
     outline: none;
 }
@@ -590,8 +587,7 @@ nav{
     height: 45px;
     transition: .3s ease;
     cursor: pointer;
-    box-shadow: -5px -5px 15px rgba(255, 102, 0, 0.7),
-        5px 5px 15px rgba(255, 112, 3, 0.607), inset -5px -5px 15px rgba(255, 100, 3, 0.687), inset 5px 5px 15px rgb(179, 66, 1);
+    box-shadow: inset -5px -5px 15px rgba(255, 100, 3, 0.574), inset 5px 5px 15px rgb(148, 55, 1);
 }
 
 .submit__form:hover{
