@@ -415,6 +415,13 @@ nav{
 /* ======================================== */
 /*          Contact CSS                     */
 /* ======================================== */
+.cont__info{
+    background: var(--gradient);
+    padding: 30px;
+    height: 320px;
+    border-radius: 10px;
+}
+
 .contact__info{
     margin-top: 10px;
     font-size: 18px;
@@ -435,7 +442,17 @@ nav{
 .contact__info a:hover{
     text-decoration: underline;
     text-underline-offset: 7px;
-    color: #fc8023;
+    color: black;
+}
+
+.cont-p{
+    margin-bottom: 15px;
+}
+
+.cont-p,
+.contact__info address,
+.contact__info a{
+    color: white;
 }
 
 .input__box{
@@ -473,8 +490,8 @@ nav{
     padding: 40px;
     border-radius: 20px;
     border: 8px solid #fc8023;
-    box-shadow: -5px -5px 15px rgba(255, 133, 4, 0.432),
-        5px 5px 15px rgba(253, 98, 9, 0.708), inset -5px -5px 15px rgba(243, 109, 6, 0.862), inset 5px 5px 15px rgba(251, 115, 4, 0.259);
+    /* box-shadow: -5px -5px 15px rgba(255, 133, 4, 0.432),
+        5px 5px 15px rgba(253, 98, 9, 0.708), inset -5px -5px 15px rgba(243, 109, 6, 0.862), inset 5px 5px 15px rgba(251, 115, 4, 0.259); */
 }
 
 .form__container .signup__form{
@@ -501,7 +518,7 @@ nav{
     font-weight: 600;
     border-radius: 25px;
     font-size: 1.2em;
-    box-shadow: -5px -5px 15px rgba(255, 133, 4, 0.432), 0px 0px 5px rgba(243, 109, 6, 0.862);
+    /* box-shadow: -5px -5px 15px rgba(255, 133, 4, 0.432), 0px 0px 5px rgba(243, 109, 6, 0.862); */
     transition: .3s ease;
     outline: none;
 }
