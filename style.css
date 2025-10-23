@@ -802,6 +802,10 @@ nav{
         color: var(--text-dark);
     }
 
+    .nav__logo a i{
+        color: #fe5c3c;
+    }
+
     .nav__menu__btn{
         display: none;
     }
